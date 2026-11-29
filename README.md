@@ -223,12 +223,10 @@ Kateqoriya liderləri dəyişmədi, yalnız gəlir rəqəmləri artdı.
 
 ## Daha çox vaxtım olsaydı
 
-- Naməlum məhsul və mənfi miqdar sətirlərinin səbəbini mənbə sistemin sahibindən soruşardım və qərarı ona görə dəyişərdim.
-- Yükləmədən sonra avtomatik məlumat keyfiyyəti yoxlamaları.
-- Təmizləmə funksiyaları üçün avtomatik testlər (`pytest`).
-- Skriptin özünü də Docker-ə qoyub `docker compose up` ilə tam işə salmaq.
-- Parolları `.env` faylına çıxarmaq, `print` əvəzinə `logging` istifadə etmək.
-- Faktda `status` dəyişikliklərinin tarixçəsini saxlamaq.
+- `P999` və mənfi miqdarlı sətirlərin səbəbini məlumatın sahibindən soruşardım.
+- Yükləmədən sonra avtomatik məlumat keyfiyyəti yoxlamaları əlavə edərdim.
+- Təmizləmə funksiyaları üçün testlər yazardım.
+- Skripti də Docker-ə qoyardım ki, hər şey bir əmrlə (`docker compose up`) işə düşsün.
 
 ## Sərf olunan vaxt və AI istifadəsi
 
