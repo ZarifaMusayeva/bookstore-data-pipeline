@@ -230,5 +230,5 @@ Kateqoriya liderləri dəyişmədi, yalnız gəlir rəqəmləri artdı.
 
 ## Sərf olunan vaxt və AI istifadəsi
 
-- Tapşırığa təxminən [X] saat sərf etdim.
-- AI alətlərindən [nə üçün istifadə etdiyinizi dürüst yazın: məsələn, məlumatın araşdırılması, kodun yazılması və yoxlanması üçün Claude-dan istifadə etdim; kodun hər sətrini başa düşdüm].
+- Tapşırığa təxminən 4-5 saat sərf etdim.
+- - AI alətlərindən (Claude) istifadə etdim: məlumat fayllarındakı problemləri araşdırmaq, təmizləmə skriptini, SQL sorğularını və README-ni hazırlamaq, həmçinin kodu addım-addım başa düşmək üçün. Təmizləmə qərarlarını (məsələn, mənfi miqdar və P999 sətirlərinin karantinə qoyulması, gəlirə yalnız completed sifarişlərin daxil edilməsi) özüm seçdim və kodu işlədib nəticələri yoxladım.
